@@ -1,7 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState, type CSSProperties } from "react";
 import type { StyleId } from "../lib/presets";
+import { QUOTES } from "../lib/quotes";
+import { useFavorites } from "../lib/useFavorites";
 import { PlateCanvas } from "./PlateCanvas";
 
 type Graphic = {
@@ -22,6 +25,8 @@ type Graphic = {
 export function Gallery({ scope }: { scope: "gallery" | "mine" }) {
   const [graphics, setGraphics] = useState<Graphic[]>([]);
   const [error, setError] = useState("");
+  const favorites = useFavorites();
+  const savedQuotes = scope === "mine" ? QUOTES.filter((quote) => favorites.ids.includes(quote.id)) : [];
 
   const load = async () => {
     const response = await fetch(`/api/graphics?scope=${scope}`);
@@ -57,11 +62,31 @@ export function Gallery({ scope }: { scope: "gallery" | "mine" }) {
         <p className="deck">
           {scope === "gallery"
             ? "Published plates stay on the server. Pin one and it joins the quotes you saved."
-            : "Saved quotes stay on the quote rack. Plates you forged or pinned are listed here, each with its author."}
+            : "Saved quotes and the plates you forged or pinned sit in this one collection. Every plate names its author."}
         </p>
-        {error ? <p className="status">{error}</p> : null}
+        {error || favorites.error ? <p className="status">{error || favorites.error}</p> : null}
       </section>
-      {graphics.length === 0 ? <div className="empty plate"><h2>The wall is bare.</h2><p>Forge a plate and publish it.</p></div> : null}
+      {scope === "mine" ? (
+        <section>
+          <p className="count-line">Saved quotes</p>
+          {savedQuotes.length === 0 ? <div className="empty plate"><h2>No quotes saved yet.</h2><p>Use Save on a card in the collection.</p></div> : (
+            <div className="grid">
+              {savedQuotes.map((quote) => (
+                <article key={quote.id} className="card plate" data-testid="saved-quote">
+                  <p className="quote-text">{quote.text}</p>
+                  <p className="byline">{quote.author}</p>
+                  <div className="card-actions">
+                    <Link className="btn btn-ember btn-small" href={`/forge?id=${encodeURIComponent(quote.id)}`}>Forge it</Link>
+                    <button type="button" className="btn btn-steel btn-small" onClick={() => void favorites.toggle(quote.id)}>Remove</button>
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </section>
+      ) : null}
+      <p className="count-line">{scope === "mine" ? "Plates" : "Gallery"}</p>
+      {graphics.length === 0 ? <div className="empty plate"><h2>The wall is bare.</h2><p>Forge a plate and publish it, or pin one from the gallery.</p></div> : null}
       <div className="grid">
         {graphics.map((graphic) => (
           <article key={graphic.id} className="card plate" data-testid="gallery-card">
