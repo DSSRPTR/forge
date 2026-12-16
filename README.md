@@ -1,24 +1,35 @@
 # Forge
 
-A motivational-quote foundry. Browse a local rack of lines on growth, resilience, grit, determination, and a positive mind, save the ones you want, and strike any line into a shareable steel plate. The graphic is drawn in the browser with HTML Canvas. No API key, and the running app does not call the network.
+A motivational-quote foundry. Browse lines on growth, resilience, grit, determination, and a positive mind, filter them by mood, and strike one line or a set of five into steel plates. Plates, pins, and saved quotes are stored in Postgres (PGlite on this machine). Graphics are drawn in the browser. The author is painted on every plate, including batch files and shared links.
 
 ## Run
 
-Node 18 or newer.
+Node 20 or newer.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the URL Vite prints (usually http://127.0.0.1:5173/). The site uses hash routing, so a static host does not need a SPA fallback.
+Open http://127.0.0.1:5173/. On this machine the signed-in viewer is simulated (`cursor/identity.dev.ts`). A published app uses Cursor sign-in instead.
 
 ```bash
 npm run build
-npm run preview
 ```
 
-`npm run build` writes `dist/`. Upload that folder anywhere that can serve static files.
+The build is a Next.js app. `cursor-app.json` asks the host for Postgres. Saved plates survive restarts there. Locally they live in `.pglite/`, which is gitignored.
+
+Custom backgrounds call OpenAI from the server with `OPENAI_API_KEY`. Until that secret is set, generation explains that it is unavailable and the 12-image library still works.
+
+## Library backgrounds
+
+`public/backgrounds/` holds twelve 1024×1024 JPEGs. Moods: Fiery (forge sparks, molten pour, anvil and hammer, ember bokeh), Epic (summit dawn, lighthouse storm, runner sunrise, desert road), Calm (misty forest, chess king), Night (city night, starfield). The press can also take an uploaded JPEG or PNG.
+
+## Also in the app
+
+- Mood chips (grit, hope, focus, courage, calm, drive, joy, wisdom, strength), keyword search, and Strike a quote.
+- Batch mode, up to five quotes, including a themed set for one mood. Story size is 1080×1920. Download writes a zip.
+- Each saved plate has a `/share/:id` link. Publishing lists it on the gallery. Pinning adds it to My rack with your saved quotes.
 
 ## Scrape
 

@@ -1,35 +1,40 @@
-import { useCallback, useState } from "react";
+"use client";
 
-const STORAGE_KEY = "forge.favorites.v1";
-
-function readFavorites(): string[] {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return [];
-    const parsed: unknown = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed.filter((item): item is string => typeof item === "string");
-  } catch {
-    return [];
-  }
-}
+import { useCallback, useEffect, useState } from "react";
 
 export function useFavorites() {
-  const [ids, setIds] = useState<string[]>(readFavorites);
+  const [ids, setIds] = useState<string[]>([]);
+  const [error, setError] = useState("");
 
-  const toggle = useCallback((id: string) => {
-    setIds((prev) => {
-      const next = prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id];
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-      } catch {
-        /* Storage can throw in private mode; the in-memory set still updates. */
-      }
-      return next;
-    });
+  const refresh = useCallback(async () => {
+    const response = await fetch("/api/favorites");
+    if (!response.ok) {
+      setError("Saved quotes could not be loaded.");
+      return;
+    }
+    const body = (await response.json()) as { ids?: string[] };
+    setIds(body.ids ?? []);
+    setError("");
   }, []);
 
-  const has = useCallback((id: string) => ids.includes(id), [ids]);
+  useEffect(() => {
+    void refresh().catch(() => setError("Saved quotes could not be loaded."));
+  }, [refresh]);
 
-  return { ids, toggle, has };
+  const toggle = useCallback(async (id: string) => {
+    const saved = !ids.includes(id);
+    setIds((prev) => (saved ? [...prev, id] : prev.filter((item) => item !== id)));
+    const response = await fetch("/api/favorites", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ quoteId: id, saved }),
+    });
+    if (!response.ok) {
+      setError("Could not update that saved quote.");
+      await refresh();
+    }
+  }, [ids, refresh]);
+
+  const has = useCallback((id: string) => ids.includes(id), [ids]);
+  return { ids, toggle, has, error };
 }

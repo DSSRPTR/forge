@@ -1,5 +1,8 @@
 import type { StyleId } from "./presets";
 
+const TEXT_FONT = 'Arial, "Helvetica Neue", sans-serif';
+const DISPLAY_FONT = 'Impact, "Arial Narrow", "Arial Black", Arial, sans-serif';
+
 export type RenderOptions = {
   text: string;
   author: string;
@@ -7,6 +10,7 @@ export type RenderOptions = {
   width: number;
   height: number;
   watermark: boolean;
+  background?: CanvasImageSource | null;
 };
 
 type Palette = {
@@ -89,7 +93,7 @@ function mulberry32(seed: number): () => number {
 }
 
 function wrapLines(ctx: CanvasRenderingContext2D, text: string, maxWidth: number, size: number): string[] {
-  ctx.font = `700 ${size}px Oswald, "Arial Narrow", sans-serif`;
+  ctx.font = `700 ${size}px ${TEXT_FONT}`;
   const words = text.split(/\s+/).filter(Boolean);
   const lines: string[] = [];
   let line = "";
@@ -138,7 +142,7 @@ function fitQuote(ctx: CanvasRenderingContext2D, text: string, maxWidth: number,
     const lines = wrapLines(ctx, text, maxWidth, mid);
     const block = lines.length * mid * 1.16;
     const widest = Math.max(...lines.map((item) => {
-      ctx.font = `700 ${mid}px Oswald, "Arial Narrow", sans-serif`;
+      ctx.font = `700 ${mid}px ${TEXT_FONT}`;
       return ctx.measureText(item).width;
     }));
     if (block <= maxHeight && widest <= maxWidth + 1) {
@@ -262,11 +266,6 @@ function drawPlateHardware(ctx: CanvasRenderingContext2D, width: number, height:
 
 export async function ensureForgeFonts(): Promise<void> {
   if (typeof document === "undefined" || !document.fonts) return;
-  await Promise.all([
-    document.fonts.load('400 72px "Bebas Neue"'),
-    document.fonts.load("700 72px Oswald"),
-    document.fonts.load("400 64px Anton"),
-  ]);
   await document.fonts.ready;
 }
 
@@ -281,12 +280,23 @@ export function renderQuote(canvas: HTMLCanvasElement, options: RenderOptions): 
   const rng = mulberry32(hashString(`${options.style}|${options.text}|${options.author}|${width}x${height}`));
   const flameHeight = Math.min(height * 0.24, width * 0.3);
 
+  if (options.background) {
+    const image = options.background;
+    const sourceWidth = "width" in image ? Number(image.width) : width;
+    const sourceHeight = "height" in image ? Number(image.height) : height;
+    const scale = Math.max(width / sourceWidth, height / sourceHeight);
+    const drawnWidth = sourceWidth * scale;
+    const drawnHeight = sourceHeight * scale;
+    ctx.drawImage(image, (width - drawnWidth) / 2, (height - drawnHeight) / 2, drawnWidth, drawnHeight);
+  }
   const background = ctx.createLinearGradient(0, 0, 0, height);
   background.addColorStop(0, palette.bgTop);
   background.addColorStop(0.55, palette.bgMid);
   background.addColorStop(1, palette.bgBot);
   ctx.fillStyle = background;
+  ctx.globalAlpha = options.background ? 0.62 : 1;
   ctx.fillRect(0, 0, width, height);
+  ctx.globalAlpha = 1;
 
   for (let y = 0; y < height; y += 2) {
     const shade = rng();
@@ -345,7 +355,7 @@ export function renderQuote(canvas: HTMLCanvasElement, options: RenderOptions): 
   ctx.letterSpacing = "0px";
 
   const kickerSize = Math.max(18, Math.round(width * 0.028));
-  ctx.font = `400 ${kickerSize}px "Bebas Neue", Oswald, sans-serif`;
+  ctx.font = `400 ${kickerSize}px ${DISPLAY_FONT}`;
   ctx.fillStyle = palette.accent;
   ctx.letterSpacing = `${Math.round(kickerSize * 0.18)}px`;
   ctx.fillText("STRUCK  IN  THE  FORGE", width / 2, Math.round(height * 0.078));
@@ -353,7 +363,7 @@ export function renderQuote(canvas: HTMLCanvasElement, options: RenderOptions): 
 
   if (!quote) {
     const promptSize = Math.max(28, Math.round(width * 0.045));
-    ctx.font = `400 ${promptSize}px "Bebas Neue", Oswald, sans-serif`;
+    ctx.font = `400 ${promptSize}px ${DISPLAY_FONT}`;
     ctx.fillStyle = palette.text;
     ctx.letterSpacing = `${Math.round(promptSize * 0.08)}px`;
     ctx.fillText("SET A LINE TO STRIKE", width / 2, height * 0.42);
@@ -368,7 +378,7 @@ export function renderQuote(canvas: HTMLCanvasElement, options: RenderOptions): 
   const blockHeight = fitted.lines.length * lineHeight + authorBand;
   let y = regionTop + Math.max(0, (maxHeight - blockHeight) / 2);
 
-  ctx.font = `700 ${fitted.size}px Oswald, "Arial Narrow", sans-serif`;
+  ctx.font = `700 ${fitted.size}px ${TEXT_FONT}`;
   ctx.fillStyle = palette.text;
   ctx.shadowColor = options.style === "molten" ? "rgba(255, 70, 20, 0.45)" : "rgba(0,0,0,0.7)";
   ctx.shadowBlur = options.style === "molten" ? 16 : 0;
@@ -398,7 +408,7 @@ export function renderQuote(canvas: HTMLCanvasElement, options: RenderOptions): 
   ctx.textBaseline = "top";
   const authorY = y + Math.round(height * 0.018);
   while (authorSize > 14) {
-    ctx.font = `400 ${authorSize}px "Bebas Neue", Oswald, sans-serif`;
+    ctx.font = `400 ${authorSize}px ${DISPLAY_FONT}`;
     ctx.letterSpacing = `${Math.round(authorSize * 0.12)}px`;
     if (ctx.measureText(author).width <= maxWidth) break;
     authorSize -= 2;
@@ -413,7 +423,7 @@ export function renderQuote(canvas: HTMLCanvasElement, options: RenderOptions): 
 function drawWatermark(ctx: CanvasRenderingContext2D, width: number, palette: Palette) {
   const size = Math.max(16, Math.round(width * 0.032));
   const margin = Math.round(width * 0.055);
-  ctx.font = `400 ${size}px Anton, "Arial Narrow", sans-serif`;
+  ctx.font = `400 ${size}px ${DISPLAY_FONT}`;
   ctx.fillStyle = palette.text;
   ctx.globalAlpha = 0.48;
   ctx.textAlign = "right";
