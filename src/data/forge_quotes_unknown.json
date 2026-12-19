@@ -1,0 +1,556 @@
+[
+ {
+  "id": "q-64466bbacd",
+  "text": "And that the human being attains only what he strives for.",
+  "author": "Unknown",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Effort",
+  "sourceIndex": 49,
+  "category": "unknown",
+  "originalAuthor": "Quran",
+  "kind": "scripture",
+  "source": "Quran",
+  "credit": "Unknown (Quran)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-7637b9be9f",
+  "text": "Verily, the Hour is coming but I am about to make it manifest so that every soul may be rewarded as it strives.",
+  "author": "Unknown",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Effort",
+  "sourceIndex": 50,
+  "category": "unknown",
+  "originalAuthor": "Quran",
+  "kind": "scripture",
+  "source": "Quran",
+  "credit": "Unknown (Quran)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-40dae83dac",
+  "text": "Even flies, parasites and microbes have their purpose to fulfil, and there is nothing superfluous in creation.",
+  "author": "Unknown",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Purpose",
+  "sourceIndex": 68,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "source-text",
+  "source": "Midrash, Genesis Rabbah",
+  "credit": "Unknown (Midrash, Genesis Rabbah)",
+  "flags": [],
+  "note": "Wikiquote (Purpose): from 'Tales and Maxims from the Midrash by Rev. Samuel Rapaport, Genesis Rabbah 10 (1907)'. A rabbinic text, no named author."
+ },
+ {
+  "id": "q-2dd680cbe2",
+  "text": "Mountains don’t move for noise; they shift with persistence.",
+  "author": "Unknown",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Perseverance",
+  "sourceIndex": 69,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unattributed",
+  "credit": "Unknown",
+  "flags": [],
+  "note": "Wikiquote (Perseverance) gives no attribution line."
+ },
+ {
+  "id": "q-aadc5a684f",
+  "text": "The road to success is filled with women pushing their husbands along.",
+  "author": "Unknown",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Success",
+  "sourceIndex": 71,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unverified",
+  "credit": "Unknown",
+  "flags": [
+   "borderline"
+  ],
+  "note": "Wikiquote (Success): 'Attributed to Lord Thomas R. Dewar... Reported as unverified in Respectfully Quoted'. Kept as unknown because the attribution is unverified."
+ },
+ {
+  "id": "q-f8b0d87d64",
+  "text": "We must walk consciously only part way toward our goal, and then leap in the dark to our success.",
+  "author": "Unknown",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Success",
+  "sourceIndex": 73,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unverified",
+  "credit": "Unknown",
+  "flags": [
+   "borderline"
+  ],
+  "note": "Wikiquote (Success): 'Author unknown; attributed to Henry David Thoreau, but not found in his works.' Kept as unknown."
+ },
+ {
+  "id": "q-809964590c",
+  "text": "Courage is the most powerful and prominent situation that a person experiences in his life and in some situations he sometimes remembers it whether at the time of victory or by chance.",
+  "author": "Unknown",
+  "topic": "grit",
+  "tags": [
+   "grit"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Courage",
+  "sourceIndex": 110,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unattributed",
+  "credit": "Unknown",
+  "flags": [],
+  "note": "Wikiquote (Courage) gives no attribution line."
+ },
+ {
+  "id": "q-61a841a881",
+  "text": "Do you know how God controls the clouds and how he causes the lightning to flash from his cloud? Do you know how the clouds float? These are the wonderful works of the One perfect in knowledge.",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Knowledge",
+  "sourceIndex": 137,
+  "category": "unknown",
+  "originalAuthor": "Book of Job",
+  "kind": "scripture",
+  "source": "Book of Job",
+  "credit": "Unknown (Book of Job)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-06ac016cb9",
+  "text": "Consider that I laboured not for myself only, but for all them that seek learning.",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Learning",
+  "sourceIndex": 229,
+  "category": "unknown",
+  "originalAuthor": "Sirach",
+  "kind": "scripture",
+  "source": "Sirach",
+  "credit": "Unknown (Sirach)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-4c256dab4b",
+  "text": "...not blind opposition to progress but opposition to blind progress...",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Progress",
+  "sourceIndex": 238,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "motto",
+  "source": "Sierra Club motto",
+  "credit": "Unknown (Sierra Club motto)",
+  "flags": [],
+  "note": "Wikiquote (Progress): 'Sierra Club motto'. An organisation motto, not a person."
+ },
+ {
+  "id": "q-c110241e53",
+  "text": "I was to learn later in life that we tend to meet any new situation by reorganizing; and a wonderful method it can be for creating the illusion of progress while producing confusion, inefficiency, and demoralization.",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Progress",
+  "sourceIndex": 241,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unverified",
+  "credit": "Unknown",
+  "flags": [
+   "borderline"
+  ],
+  "note": "Wikiquote (Progress): 'Attributed to Petronius. Robert Townsend, Up the Organization (1970). Reported as unverified'. Kept as unknown."
+ },
+ {
+  "id": "q-c63ad0d429",
+  "text": "Nagarjuna, The Tree of Wisdom",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Discipline",
+  "sourceIndex": 243,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "data-issue",
+  "credit": "Unknown",
+  "flags": [
+   "data-issue"
+  ],
+  "note": "Not a quote: the scraper captured the attribution line 'Nagarjuna, The Tree of Wisdom' as a quote. It belongs to row 242. Kept in this file so counts add up to 504; the Page should not use it."
+ },
+ {
+  "id": "q-db18cfa442",
+  "text": "Our royal master saw with heedful eyes The state of his two universities; To one he sends a regiment, for why? That learned body wanted loyalty. To the other books he gave, as well discerning, How much that loyal body wanted learning.",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Learning",
+  "sourceIndex": 245,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unverified",
+  "credit": "Unknown",
+  "flags": [
+   "verse-excerpt",
+   "borderline"
+  ],
+  "note": "Wikiquote (Learning): 'Version attributed to Thomas Warton' of an older epigram. Kept as unknown because the attribution is hedged. Verse excerpt."
+ },
+ {
+  "id": "q-fef54924d0",
+  "text": "Through wisdom is an house builded; and by understanding it is established: And by knowledge shall the chambers be filled with all precious and pleasant riches.",
+  "author": "Unknown",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Knowledge",
+  "sourceIndex": 248,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "scripture",
+  "source": "The Bible (KJV), Proverbs 24:3-4",
+  "credit": "Unknown (The Bible (KJV), Proverbs 24:3-4)",
+  "flags": [],
+  "note": "Wikiquote (Knowledge): 'The Bible (KJV), Proverbs 24:3-4.'"
+ },
+ {
+  "id": "q-1c047f3b4f",
+  "text": "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore.",
+  "author": "Unknown",
+  "topic": "positive-mindset",
+  "tags": [
+   "positive-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Joy",
+  "sourceIndex": 352,
+  "category": "unknown",
+  "originalAuthor": "Psalms",
+  "kind": "scripture",
+  "source": "Psalms",
+  "credit": "Unknown (Psalms)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-ad16d68c42",
+  "text": "For evy minute you are angry you lose sixty seconds of happiness",
+  "author": "Unknown",
+  "topic": "positive-mindset",
+  "tags": [
+   "positive-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Happiness",
+  "sourceIndex": 376,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unverified",
+  "credit": "Unknown",
+  "flags": [
+   "borderline"
+  ],
+  "note": "Wikiquote (Happiness) credits Ralph Waldo Emerson, but the footnote cites a sayings site for Abdelnasser Abdelfattah, and no Emerson source is given. Kept as unknown because the attribution looks unreliable."
+ },
+ {
+  "id": "q-328a555748",
+  "text": "Happy are those conscious of their spiritual need, since the Kingdom of the heavens belongs to them.",
+  "author": "Unknown",
+  "topic": "positive-mindset",
+  "tags": [
+   "positive-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Happiness",
+  "sourceIndex": 377,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "scripture",
+  "source": "Beatitudes, Matthew 5",
+  "credit": "Unknown (Beatitudes, Matthew 5)",
+  "flags": [],
+  "note": "Text matches the Beatitudes (Matthew 5:3, New World Translation wording). Wikiquote's extract gives no attribution line; the passage is identified from the text."
+ },
+ {
+  "id": "q-49bb99a792",
+  "text": "Hope for the best and prepare for the worst.",
+  "author": "Unknown",
+  "topic": "positive-mindset",
+  "tags": [
+   "positive-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Hope",
+  "sourceIndex": 378,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "anonymous",
+  "credit": "Unknown",
+  "flags": [],
+  "note": "Wikiquote (Hope) '~ Anonymous'."
+ },
+ {
+  "id": "q-95db04892c",
+  "text": "Corn shall make the young men cheerful.",
+  "author": "Unknown",
+  "topic": "positive-mindset",
+  "tags": [
+   "positive-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Cheerfulness",
+  "sourceIndex": 395,
+  "category": "unknown",
+  "originalAuthor": "Zachariah",
+  "kind": "scripture",
+  "source": "Zechariah 9:17",
+  "credit": "Unknown (Zechariah 9:17)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-6275568de9",
+  "text": "The strength of my god completes my own.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Strength",
+  "sourceIndex": 402,
+  "category": "unknown",
+  "originalAuthor": "Anonymous",
+  "kind": "anonymous",
+  "source": "Sumerian proverb",
+  "credit": "Unknown (Sumerian proverb)",
+  "flags": [],
+  "note": "Wikiquote (Strength): 'Anonymous, Sumerian proverb, Collection IX, Electronic Text Corpus of Sumerian Literature, 3rd millennium BCE'."
+ },
+ {
+  "id": "q-6610bd1138",
+  "text": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Patience",
+  "sourceIndex": 405,
+  "category": "unknown",
+  "originalAuthor": "Book of Proverbs",
+  "kind": "scripture",
+  "source": "Book of Proverbs",
+  "credit": "Unknown (Book of Proverbs)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-b6c17fa7e5",
+  "text": "As thy days, so shall thy strength be.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Strength",
+  "sourceIndex": 412,
+  "category": "unknown",
+  "originalAuthor": "Deuteronomy",
+  "kind": "scripture",
+  "source": "Deuteronomy",
+  "credit": "Unknown (Deuteronomy)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-2215c96421",
+  "text": "They go from strength to strength.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Strength",
+  "sourceIndex": 451,
+  "category": "unknown",
+  "originalAuthor": "KJV",
+  "kind": "scripture",
+  "source": "KJV Bible",
+  "credit": "Unknown (KJV Bible)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-a266fefb9a",
+  "text": "God is with those who persevere.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Perseverance",
+  "sourceIndex": 452,
+  "category": "unknown",
+  "originalAuthor": "Koran",
+  "kind": "scripture",
+  "source": "Koran (Quran)",
+  "credit": "Unknown (Koran (Quran))",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-affad5a20e",
+  "text": "By perseverance the snail reached the ark.",
+  "author": "Proverb",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Perseverance",
+  "sourceIndex": 466,
+  "category": "unknown",
+  "originalAuthor": "Proverb",
+  "kind": "proverb-label",
+  "credit": "Proverb",
+  "flags": [],
+  "note": "Wikiquote (Perseverance): 'Proverb, published by Charles Spurgeon in The Salt-cellars (1889)'. Kept the author label 'Proverb', so the credit reads 'Proverb'."
+ },
+ {
+  "id": "q-cd779438d4",
+  "text": "If thou faint in the day of adversity thy strength is small.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Adversity",
+  "sourceIndex": 480,
+  "category": "unknown",
+  "originalAuthor": "The Bible",
+  "kind": "scripture",
+  "source": "The Bible",
+  "credit": "Unknown (The Bible)",
+  "flags": [],
+  "note": "Dataset author is the name of a religious text, not a person: kept as unknown with the text recorded as the source."
+ },
+ {
+  "id": "q-14de0c73f8",
+  "text": "And He said to me, \"My grace is sufficient for you, for My strength is made perfect in weakness.\" Therefore most gladly I will rather boast in my infirmities, that the power of Christ may rest upon me.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Strength",
+  "sourceIndex": 486,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "scripture",
+  "source": "2 Corinthians 12:9 (NKJV)",
+  "credit": "Unknown (2 Corinthians 12:9 (NKJV))",
+  "flags": [],
+  "note": "Wikiquote (Strength): '2 Corinthians 12:9 (NKJV)'."
+ },
+ {
+  "id": "q-85a99914fe",
+  "text": "The reward of patience is patience.",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Patience",
+  "sourceIndex": 491,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unverified",
+  "credit": "Unknown",
+  "flags": [
+   "borderline"
+  ],
+  "note": "Wikiquote (Patience): 'Anonymous, but commonly attributed to Augustine of Hippo.'"
+ },
+ {
+  "id": "q-9941e45705",
+  "text": "The struggles you face are the pen…",
+  "author": "Unknown",
+  "topic": "resilience",
+  "tags": [
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Perseverance",
+  "sourceIndex": 492,
+  "category": "unknown",
+  "originalAuthor": "Unknown",
+  "kind": "unattributed",
+  "credit": "Unknown",
+  "flags": [],
+  "note": "Wikiquote (Perseverance) gives no attribution line; the text is truncated with '…'."
+ }
+]

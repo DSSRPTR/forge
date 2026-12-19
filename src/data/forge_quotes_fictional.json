@@ -1,0 +1,107 @@
+[
+ {
+  "id": "q-99ca25d6cb",
+  "text": "There's no escaping reason, no denying purpose, for as we both know, without purpose we would not exist. It is purpose that created us, purpose that connects us, purpose that pulls us, that guides us, that drives us; it is purpose that defines us, purpose that binds us.",
+  "author": "Agent Smith",
+  "topic": "determination",
+  "tags": [
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Purpose",
+  "sourceIndex": 61,
+  "category": "fictional",
+  "character": "Agent Smith",
+  "writer": "The Wachowskis",
+  "work": "The Matrix Reloaded (2003)",
+  "originalAuthor": "Agent Smith",
+  "credit": "Agent Smith (The Wachowskis, The Matrix Reloaded (2003))",
+  "flags": [],
+  "note": "Wikiquote (Purpose): 'Agent Smith to Neo in The Matrix Reloaded (2003), written by the Wachowskis.'"
+ },
+ {
+  "id": "q-9eef60aded",
+  "text": "In formal battle, discipline is more important than courage.",
+  "author": "Tyrion Lannister",
+  "topic": "grit",
+  "tags": [
+   "grit"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Discipline",
+  "sourceIndex": 108,
+  "category": "fictional",
+  "character": "Tyrion Lannister",
+  "writer": "George R. R. Martin",
+  "work": "A Clash of Kings",
+  "originalAuthor": "Tyrion Lannister",
+  "credit": "Tyrion Lannister (George R. R. Martin, A Clash of Kings)",
+  "flags": [],
+  "note": "Wikiquote (Discipline): 'Tyrion Lannister, in George R.R. Martin, A Clash of Kings Chapter Tyrion (XII)'. It is A Clash of Kings, not A Game of Thrones."
+ },
+ {
+  "id": "q-9d4ca657c7",
+  "text": "Curiosity, curiosity, curiosity, is an imperious tyrant, and it will be obeyed",
+  "author": "Clerage",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Curiosity",
+  "sourceIndex": 145,
+  "category": "fictional",
+  "character": "Clerage",
+  "writer": null,
+  "work": "The Fruitless Repentance; Or, The History of Miss Kitty Le Fever (1769)",
+  "originalAuthor": "Clerage",
+  "credit": "Clerage (The Fruitless Repentance; Or, The History of Miss Kitty Le Fever (1769))",
+  "flags": [
+   "borderline"
+  ],
+  "note": "Wikiquote (Curiosity): 'Clerage, in The Fruitless Repentance...'. The work is an anonymous epistolary novel (library catalogues: 'doubtfully attributed to Mrs. Inchbald'). Not confirmed whether Clerage is a character or a pen name, so this is a borderline call; no writer is named."
+ },
+ {
+  "id": "q-514bbdc3c4",
+  "text": "Abraham Van Helsing: Nothing is too small. I counsel you, put down in record even your doubts and surmises. Hereafter it may be of interest to you to see how true you guess. We learn from failure, not from success!",
+  "author": "Abraham Van Helsing",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset",
+   "resilience",
+   "determination"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Learning",
+  "sourceIndex": 156,
+  "category": "fictional",
+  "character": "Abraham Van Helsing",
+  "writer": "Bram Stoker",
+  "work": "Dracula",
+  "originalAuthor": "Dracula",
+  "credit": "Abraham Van Helsing (Bram Stoker, Dracula)",
+  "flags": [],
+  "note": "Dataset author was 'Dracula' (the work title). Wikiquote (Learning): 'Abraham Van Helsing: ... - Dracula by Bram Stoker'. The speaker is the character Van Helsing, not Dracula himself. The quote text begins with the speaker prefix 'Abraham Van Helsing:'."
+ },
+ {
+  "id": "q-d395dadfff",
+  "text": "A fight is not won by one punch or kick. Either learn to endure or hire a bodyguard.",
+  "author": "Sensei Soji",
+  "topic": "growth-mindset",
+  "tags": [
+   "growth-mindset",
+   "resilience"
+  ],
+  "sourceName": "Wikiquote",
+  "sourceUrl": "https://en.wikiquote.org/wiki/Endurance",
+  "sourceIndex": 239,
+  "category": "fictional",
+  "character": "Sensei Soji",
+  "writer": null,
+  "work": "Tales of a Teenage Ninja, Book One",
+  "originalAuthor": "Unknown",
+  "credit": "Sensei Soji (Tales of a Teenage Ninja, Book One)",
+  "flags": [],
+  "note": "Wikiquote (Endurance): 'Sensei Soji quoted in Tales of a Teenage Ninja - Book One p. 150'. The page does not name the writer, so none is given."
+ }
+]
